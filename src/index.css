@@ -1,0 +1,89 @@
+:root {
+  /* Core Brand Tokens: Midnight Blue, Warm Ivory, Electric Blue */
+  --midnight-950: #07101f;
+  --midnight-900: #0b1526;
+  --midnight-800: #13233b;
+  --midnight-700: #1c3152;
+  --ivory-50: #fdfcf8;
+  --ivory-100: #faf7f0;
+  --ivory-200: #f1eadc;
+  --ivory-300: #e3d9c6;
+  --electric-600: #1d4ed8;
+  --electric-500: #2563eb;
+  --electric-400: #38bdf8;
+  --luminous-gold: #d97706;
+  --luminous-amber: #f59e0b;
+  --crimson-boundary: #dc2626;
+  --emerald-live: #10b981;
+
+  --ink-primary: #0f1b2d;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --border-subtle: rgba(15, 27, 45, 0.12);
+  --shadow-elevated: 0 18px 42px rgba(7, 16, 31, 0.22);
+  --shadow-card: 0 10px 26px rgba(7, 16, 31, 0.12);
+
+  --font-display: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  color-scheme: light;
+  font-family: var(--font-sans);
+  color: var(--ink-primary);
+  background: var(--midnight-900);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2.5px solid var(--electric-400);
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
