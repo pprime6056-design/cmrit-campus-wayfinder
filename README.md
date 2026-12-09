@@ -44,3 +44,4 @@ Interactive pedestrian navigation, indoor floor directory, and campus issue repo
    npm run build
    ```
    ##bharatesh
+   ##Nikhil
